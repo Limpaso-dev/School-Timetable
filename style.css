@@ -1,0 +1,168 @@
+ *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: white;
+            color: #2c3e50;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        
+        .container { 
+            max-width: 1400px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(204, 40, 40, 0.1);
+            padding: 25px;
+            overflow: hidden;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 25px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #0a0909;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            margin-bottom: 8px;
+            font-size: 32px;
+        }
+        
+        .academic-year {
+            color: #0fd5e3;
+            font-weight: 500;
+            font-size: 18px;
+        }
+        
+        .timetable-container {
+            overflow-x: auto;
+            margin-bottom: 25px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 1200px;
+        }
+        
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px 8px;
+            text-align: center;
+            font-size: 14px;
+        }
+        
+        th {
+            background-color: #575454;
+            color: white;
+            font-weight: 600;
+            position: sticky;
+            top: 0;
+        }
+        
+        .time-header {
+            background-color: #575454(54, 49, 49);
+            font-weight: 500;
+        }
+        
+        .day-header {
+            background-color: #e0eae9;
+            font-weight: 600;
+            writing-mode: vertical-lr;
+            transform: rotate(180deg);
+            padding: 15px 5px;
+        }
+        
+        .day-group {
+            background-color: #ecf0f1;
+            font-weight: 600;
+            text-align: center;
+        }
+        
+        .year-header {
+            background-color: white;
+            color: white;
+            font-weight: 500;
+            text-align: center;
+        }
+        
+        .break-cell {
+            background-color: white
+            font-weight 500;
+            text-align: center;
+        }
+         
+        .lunch-cell {
+            background-color: #ffffff;
+            font-weight: 500;
+            text-align: center;
+        }
+        
+        .devotion-cell {
+            background-color: #dfe6e9;
+            font-weight: 500;
+        }
+        
+        .subject-cell {
+            background-color: #e8f4fc;
+        }
+        
+        tr:hover {
+            background-color: #f5f7fa;
+        }
+        
+        .teachers-list {
+            margin-top: 35px;
+            padding: 20px;
+            background-color: #ffffff;
+            border-radius: 8px;
+        }
+        
+        .teachers-list h2 {
+            color: #2c3e50;
+            margin-bottom: 18px;
+            text-align: center;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        .teacher-items {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+        }
+        
+        .teacher-item {
+            padding: 10px 18px;
+            background: #e8f4fc;
+            border-radius: 20px;
+            font-size: 15px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+            h1 {
+                font-size: 24px;
+            }
+            
+            .academic-year {
+                font-size: 16px;
+            }
+            
+            th, td {
+                padding: 8px 5px;
+                font-size: 12px;
+            }
+            
+            .teacher-item {
+                padding: 8px 15px;
+                font-size: 14px;
+            }
